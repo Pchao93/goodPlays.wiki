@@ -1,3 +1,6 @@
+# GoodGames Sample State
+
+```js
     {
         entities: {
             Games: {
@@ -47,3 +50,4 @@
             username: "Mandarinez",
         }
     }
+```
