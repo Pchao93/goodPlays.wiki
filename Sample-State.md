@@ -34,12 +34,15 @@
                 }
             }
         },
-        Users: {
+        users: {
             1: {
                 id: 1.
                 username: Mandarinez,
-
             }
+        },
+        ui: {
+            loading: true/false
+            modal: "signup"/"login"
         }
         errors: {
             login: ["Incorrect username/password combination"],
