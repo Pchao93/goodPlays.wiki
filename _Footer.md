@@ -1,1 +1,1 @@
-[Home](https://github.com/Pchao93/goodgames/wiki)
+[Index](https://github.com/Pchao93/goodgames/wiki)
