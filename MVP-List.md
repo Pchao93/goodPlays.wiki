@@ -21,14 +21,28 @@
   * Adequate styling
   * Smooth, bug-free navigation
   * Adequate and appropriate seeds to demonstrate the feature
-### 8. Bonus: Search across multiple models
-  * Users can dynamically search for games, and players are shown recommendations based on their collections
-  * Adequate styling
-  * Smooth, bug-free navigation
-  * Adequate and appropriate seeds to demonstrate the feature
-### 9. Bonus: Tags
+### 8. Bonus: Tags
   * Games are given different tags to indicate specific qualities. 
   * Adequate styling
   * Smooth, bug-free navigation
   * Adequate and appropriate seeds to demonstrate the feature
-
+### 9. Bonus: Search across multiple models
+  * Users can dynamically search for games, and players are shown recommendations based on their collections
+  * Adequate styling
+  * Smooth, bug-free navigation
+  * Adequate and appropriate seeds to demonstrate the feature
+### 10. Bonus: Profiles
+  * Users have a profile displaying their collections and latest reviews
+  * Adequate styling
+  * Smooth, bug-free navigation
+  * Adequate and appropriate seeds to demonstrate the feature
+### 11. Bonus: Friendships
+  * Users can befriend other users and receive notifications about their activity
+  * Adequate styling
+  * Smooth, bug-free navigation
+  * Adequate and appropriate seeds to demonstrate the feature
+### 12. Bonus: Posts and Comments
+  * Users can leave comments on profiles and reviews
+  * Adequate styling
+  * Smooth, bug-free navigation
+  * Adequate and appropriate seeds to demonstrate the feature
