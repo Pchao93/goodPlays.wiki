@@ -3,9 +3,9 @@
 ## Frontend Routes
 + `/login` - render login modal
 + `/signup` = render signup modal
-+ `/index` - view top games, search, home page
++ `/directory` - view top games, search, home page
 + `/users/:userId` - user profiles
-+ `/index/game/:gameId` - view a single game
++ `/directory/game/:gameId` - view a single game
 + `/collections/:userId` - show a user's collections
 
 ---
@@ -34,6 +34,7 @@
 + `GET /api/collections/:id` - returns a single collection
 + `GET /api/collections` - returns a user's collections
 + `POST /api/collections` - create a collection
++ `PATCH /api/collectings/:id` - edit a collection's name
 + `DELETE /api/collections/:id` - delete a collection
 
 ### collectings
