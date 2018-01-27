@@ -50,6 +50,7 @@ https://docs.google.com/spreadsheets/d/1d2O1BpYXZdlygOM6nn6D_HKFg1H9LF5Yum6q6T7n
 
 ## Developer (bonus)
 |  Column Name 	|   Column Type	|   Column Restriction	|
+|---	|---	|---	|
 |   id	|   integer	|   not null, primary key	|
 |   name	|   string	|   not null	|
 
