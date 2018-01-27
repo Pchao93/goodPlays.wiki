@@ -1,5 +1,5 @@
 ### 1. New account creation, login, and guest/demo login (1 day)
-### 2. A production README (.5 day)
+### 2. A production README (0.5 day)
 ### 3. Hosting on Heroku (0.5 day)
 ### 4. Games (2 days)
   * Users can view individual games and their details
