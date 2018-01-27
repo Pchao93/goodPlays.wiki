@@ -1,36 +1,64 @@
-### General
+## General
 
 * `App`
-  * `Nav Bar` 
-  * `Side Bar`
-  * `Main Page`
+  * `NavBarContainer` 
+  * `SideBar`
+  * `MainPage`
+ 
+### Session Form
 
-### Nav Bar
-* `Nav Bar`
-  * `Nav Buttons`
-  * `User Controls`
-  * `Search Bar`
+* `LoginFormContainer`
+  * `LoginForm` 
+* `SignupFormContainer`
+  * `SignupForm`
+
+
+### Navigation
+* `NavBar`
+  * `NavButtons`
+  * `SessionButtonsContainer`
+    * `SessionButtons`
+      * state: `session`
+  * `SearchBarContainer`
+    * `SearchBar`
+      * state: `gameQuery`
 
 ### Side Bar
-* `Collections List Container`
-  * `Collections List`
-    * `Collections List Item`
-* `Friends List Container`
-  * `Friends List`
-    * `Friends List Item`
-* `Friends Search`
+* SideBar
+  * `CollectionsListContainer`
+   * state: `collections`
+    * `CollectionsList`
+      * `CollectionsListItem`
+  * `FriendsListContainer`
+    * `FriendsList`
+      * state: `users`
+      * `FriendsListItem``
+  * `FriendSearchContainer`
+    * `FriendsSearch`
+      * state: `friendQuery`
 
 ### Main Page/Search Results/Collection Display
-* `Game List Container`
-  * `Game List`
-    * `Game List Item`
-      * `Collection Button`
+* routes: `'directory', '/search', '/collections/id'`
+* `GameListContainer`
+  * state: `games`
+  * state: `index header`
+  * `GameList`
+    * `GameListItem`
+      * `CollectionButton`
+        * state: `collection, played status`
 
 ### Game Show
 * `Game Show Container`
+  * state: `games`
   * `Game Show Page`
-    * `Game List Item`
-    * `Game Information`
-    * `Purchase Links`
-    * `Game Reviews`
+    * `GameListItem`
+    * `CollectionButton`
+      * state: `collection, played status`
+    * `GameInformation`
+    * `PurchaseLinks`
+    * `TwitchStreams`
+    * `GameReviewsList`
+      * state: `reviews, users`
+      * `GameReviewsItem`
+      * `GameReviewForm`
 
