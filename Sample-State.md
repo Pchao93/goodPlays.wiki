@@ -27,7 +27,7 @@
             Reviews: {
                 1: {
                     id: 1,
-                    user: 1,
+                    user_id: 1,
                     game_id: 1,
                     score: 5,
                     body: "this game is awesome!"
@@ -38,6 +38,7 @@
             1: {
                 id: 1.
                 username: Mandarinez,
+                shelves: [1]
             }
         },
         ui: {
@@ -46,7 +47,7 @@
         }
         errors: {
             login: ["Incorrect username/password combination"],
-            reviewForm: ["Review body cannot be blank"],
+            review: ["Review body cannot be blank"],
         },
         session: {
             id: 1,
