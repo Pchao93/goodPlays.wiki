@@ -1,11 +1,8 @@
 # GoodGames Routes
 
----
-# Bluebird Routes
-
 ## Frontend Routes
-+ `/login`
-+ `/signup`
++ `/login` - render login modal
++ `/signup` = render signup modal
 + `/index` - view top games, search, home page
 + `/users/:userId` - user profiles
 + `/index/game/:gameId` - view a single game
@@ -15,30 +12,35 @@
 
 ## API Endpoints
 
-### `users`
-+ `GET /api/users` - returns the user information for the User Search feature
-+ `POST /api/users` - sign up
+### users
++ `GET /api/users` - returns the user information for the User Search feature (bonus)
++ `POST /api/users` - sign up 
 
-### `games`
+### session
++ `POST /api/session` - log in
++ `DELETE /api/session` - log out
+
+### games
 + `GET /api/games` - returns relevant games (filtered by `data`/`params`)
 + `GET /api/games/:id` - returns game
 
-### `review`
+### review
 + `GET /api/games/:game_id/reviews` - returns reviews for a game
 + `POST /api/games/:game_id/reviews` - creates a review for a specific game
 + `PATCH /api/reviews/:id` - edit a review
 + `DELETE /api/reviews/:id` - remove a review
 
-### `collections`
+### collections
 + `GET /api/collections/:id` - returns a single collection
 + `GET /api/collections` - returns a user's collections
 + `POST /api/collections` - create a collection
 + `DELETE /api/collections/:id` - delete a collection
 
-### `collectings`
+### collectings
 + `POST /api/collectings` - add a game to a collection
 + `DELETE /api/collectings/:id` - remove a game from a collection
 
 
-### `search`
-+  `GET /api/search?:query_string`
+### search
++  `GET /api/search?:query_string` (bonus)
+
