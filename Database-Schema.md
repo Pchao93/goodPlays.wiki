@@ -38,7 +38,7 @@
 |   body	|   text	|   not null	|
 |   rating	|   integer	|   not null	|
 
-## Collecting (Join Table)
+## UserGames (Join Table)
 
 |  Column Name 	|   Column Type	|   Column Restriction	|
 |---	|---	|---	|
@@ -65,7 +65,7 @@
 |   game_id	|   integer	|   not null, foreign key	|
 |   genre_id	|   integer	|   not null, foreign key	|
 
-## Friendships (Join Table)(Bonus)
+## UserFriends (Join Table)(Bonus)
 |  Column Name 	|   Column Type	|   Column Restriction	|
 |---	|---	|---	|
 |   id	|   integer	|   not null, primary key	|
