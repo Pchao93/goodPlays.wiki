@@ -16,7 +16,7 @@
   * Adequate syling
   * Smooth, bug-free navigation
   * Adequate and appropriate seeds to demonstrate the feature
-### 7. Played Status (will read, have read, etc.) (2 days)
+### 7. Played Status (will play, have played, etc.) (2 days)
   * Users can indicate to other users whether they are interested in or have already played a game
   * Adequate styling
   * Smooth, bug-free navigation
