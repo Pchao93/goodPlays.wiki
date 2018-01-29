@@ -4,6 +4,8 @@
 |---	|---	|---	|
 |   id	|   integer	|   not null, primary key	|
 |   username	|   string	|   not null, unique	|
+|   password_digest	|   string	|   not null	|
+|   email	|   string	|   not null, unique	|
 |   session token	|   string	|   not null, indexed	|
 
 ## Games
@@ -14,11 +16,9 @@
 |   developer_id	|   string	|   not null, foreign key	|
 |   title	|   string	|   not null	|
 |   image_url	|   text	|   not null	|
-|   platform_tags	|   string[]	|   not null	|
 |   description	|   text	|   not null	|
 |   amazon_url	|   text	|   not null	|
 |   release_date	|   text	|   not null	|
-|   genre_tags	|   string[]	|   not null	|
 
 ## Collections
 
