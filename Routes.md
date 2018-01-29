@@ -5,8 +5,8 @@
 + `/signup` = render signup modal
 + `/directory` - view top games, search, home page
 + `/users/:userId` - user profiles
-+ `/directory/game/:gameId` - view a single game
-+ `/collections/:userId` - show a user's collections
++ `/games/:gameId` - view a single game
++ `/collections/:collectionId` - show a user's collections
 
 ---
 
