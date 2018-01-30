@@ -32,9 +32,8 @@
                     score: 5,
                     body: "this game is awesome!"
                 }
-            }
-        },
-        users: {
+            },
+            users: {
             1: {
                 id: 1.
                 username: Mandarinez,
