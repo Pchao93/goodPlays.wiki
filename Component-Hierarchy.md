@@ -26,7 +26,7 @@
 ### Side Bar
 * SideBar
   * `CollectionsListContainer`
-   * state: `collections, session`
+   * state: `collections, session, ui`
     * `CollectionsList`
       * `CollectionsListItem`
   * `FriendsListContainer`
