@@ -17,7 +17,6 @@
 |   title	|   string	|   not null	|
 |   image_url	|   text	|   not null	|
 |   description	|   text	|   not null	|
-|   amazon_url	|   text	|   not null	|
 |   release_date	|   text	|   not null	|
 
 ## Collections
