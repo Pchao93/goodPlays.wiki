@@ -19,23 +19,23 @@
   * `SessionButtonsContainer`
     * `SessionButtons`
       * state: `session`
-  * `SearchBarContainer`
+  * `SearchBarContainer` (Bonus)
     * `SearchBar`
-      * state: `gameQuery`
+      * state: `gameQuery, games, session`
 
 ### Side Bar
 * SideBar
   * `CollectionsListContainer`
-   * state: `collections`
+   * state: `collections, session`
     * `CollectionsList`
       * `CollectionsListItem`
   * `FriendsListContainer`
     * `FriendsList`
-      * state: `users`
+      * state: `users, session`
       * `FriendsListItem``
   * `FriendSearchContainer`
     * `FriendsSearch`
-      * state: `friendQuery`
+      * state: `friendQuery, session`
 
 ### Main Page/Search Results/Collection Display
 * routes: `'directory', '/search', '/collections/id'`
@@ -53,12 +53,12 @@
   * `Game Show Page`
     * `GameListItem`
     * `CollectionButton`
-      * state: `collection, played status`
+      * state: `collection, played status, session`
     * `GameInformation`
-    * `PurchaseLinks`
-    * `TwitchStreams`
+    * `PurchaseLinks` (Bonus)
+    * `TwitchStreams` (Bonus)
     * `GameReviewsList`
-      * state: `reviews, users`
+      * state: `reviews, users, session`
       * `GameReviewsItem`
       * `GameReviewForm`
 
