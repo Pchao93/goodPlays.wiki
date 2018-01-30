@@ -38,7 +38,7 @@
 |   body	|   text	|   not null	|
 |   rating	|   integer	|   not null	|
 
-## UserGames (Join Table)
+## CollectionGames (Join Table)
 
 |  Column Name 	|   Column Type	|   Column Restriction	|
 |---	|---	|---	|
