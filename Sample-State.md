@@ -41,8 +41,9 @@
             }
         },
         ui: {
-            loading: true/false
-            modal: "signup"/"login"
+            loading: true/false,
+            modal: "signup"/"login",
+            sidebarCollectionForm: true/false
         }
         errors: {
             login: ["Incorrect username/password combination"],
